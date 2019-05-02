@@ -4,3 +4,4 @@ Welcome to the Utopian-Projects wiki!
 * Utopian Fond
 * Utopian Knowledge Base
 * Utopian Project Incubator
+* Art connector
